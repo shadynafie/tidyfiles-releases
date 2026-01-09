@@ -5,8 +5,14 @@ TidyFiles is a cross-platform desktop app that renames files based on their actu
 This repository hosts the public releases (DMG and EXE) for easy downloads and update tracking.
 
 ## Quick Download
-- macOS: https://github.com/shadynafie/tidyfiles-releases/releases/latest/download/TidyFiles.dmg
-- Windows: https://github.com/shadynafie/tidyfiles-releases/releases/latest/download/TidyFiles.exe
+<div>
+  <a href="https://github.com/shadynafie/tidyfiles-releases/releases/latest/download/TidyFiles.dmg">
+    <img src="https://img.shields.io/badge/Download-macOS%20DMG-black?style=for-the-badge&logo=apple" alt="Download macOS DMG" />
+  </a>
+  <a href="https://github.com/shadynafie/tidyfiles-releases/releases/latest/download/TidyFiles.exe">
+    <img src="https://img.shields.io/badge/Download-Windows%20EXE-black?style=for-the-badge&logo=windows" alt="Download Windows EXE" />
+  </a>
+</div>
 
 ## What TidyFiles Does
 - Reads file content and metadata to generate meaningful names.
